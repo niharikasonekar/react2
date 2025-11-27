@@ -27,7 +27,7 @@ const APP=()=>{
     <li>service</li>
     <li>contact</li>
   </ul>
-  <button className='border bg-emerald-400 rounded-2xl p-2'></button>
+  <button  className='border bg-emerald-400 rounded-2xl p-2'></button>
 </header>
 
     </>
